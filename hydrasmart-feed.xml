@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>HydraSmart News Feed</title>
+    <link>https://jkartworks.my.canva.site/hydra-smart</link>
+    <description>Latest updates, eco tips, and product news from HydraSmart.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 22 Aug 2025 19:25:04 +0000</lastBuildDate>
+    <ttl>180</ttl>
+
+    <item>
+      <title>HydraSmart Launch Announcement</title>
+      <link>https://jkartworks.my.canva.site/hydra-smart</link>
+      <guid>hydrasmart-news-001</guid>
+      <pubDate>Fri, 22 Aug 2025 19:25:04 +0000</pubDate>
+      <description><![CDATA[We are proud to launch HydraSmart — the smart, eco‑friendly water bottle with UV‑C self‑cleaning and hydration tracking.]]></description>
+    </item>
+
+    <item>
+      <title>Eco Tip: Reduce Single-Use Plastics</title>
+      <link>https://jkartworks.my.canva.site/hydra-smart</link>
+      <guid>hydrasmart-news-002</guid>
+      <pubDate>Fri, 22 Aug 2025 19:25:04 +0000</pubDate>
+      <description><![CDATA[Join us in reducing 100,000 single‑use bottles this year! Small steps lead to big change.]]></description>
+    </item>
+
+    <item>
+      <title>Special Launch Offer: 10% Off HydraSmart</title>
+      <link>https://jkartworks.my.canva.site/hydra-smart</link>
+      <guid>hydrasmart-news-003</guid>
+      <pubDate>Fri, 22 Aug 2025 19:25:04 +0000</pubDate>
+      <description><![CDATA[Celebrate our launch with 10% off your first HydraSmart purchase. Limited‑time offer.]]></description>
+    </item>
+
+  </channel>
+</rss>
